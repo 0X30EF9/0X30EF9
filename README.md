@@ -21,9 +21,9 @@ I build deterministic control, visual servoing, kinematic calibration, and safet
 
 ## Hardware Validation Snapshots
 
-| 1.5 mm Radial-Clearance Peg-in-Hole (`carm-open-vocab-servo`) | Cross-Platform 6-DoF Arm Wrist RGB IBVS (`b2-ptz-visual-servo`) |
+| 1.5 mm Clearance Peg-in-Hole (`carm-open-vocab-servo`) | Cross-Platform 6-DoF Arm Wrist RGB IBVS (`b2-ptz-visual-servo`) |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/0X30EF9/carm-open-vocab-servo/main/assets/pih_attempt2_flush_seated.jpg" alt="1.5mm clearance peg-in-hole seated flush" width="420" /> | <img src="https://raw.githubusercontent.com/0X30EF9/b2-ptz-visual-servo/main/captures/carm_a3_ibvs/comparison_carm_a3_ibvs.jpg" alt="Open-loop vs closed-loop angle_ibvs on CVTE CARM A3" width="420" /> |
+| <img src="https://raw.githubusercontent.com/0X30EF9/carm-open-vocab-servo/main/assets/videos/insert_1_5mm_hole.gif" alt="1.5mm clearance peg-in-hole real-hardware insertion demo" width="300" /> | <img src="https://raw.githubusercontent.com/0X30EF9/b2-ptz-visual-servo/main/captures/carm_a3_ibvs/comparison_carm_a3_ibvs.jpg" alt="Open-loop vs closed-loop angle_ibvs on CVTE CARM A3" width="440" /> |
 
 ---
 
