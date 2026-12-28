@@ -21,9 +21,9 @@ I build deterministic control, visual servoing, kinematic calibration, and safet
 
 ## Hardware Validation Snapshots
 
-| 1.5 mm Clearance Peg-in-Hole (`carm-open-vocab-servo`) | Cross-Platform 6-DoF Arm Wrist RGB IBVS (`b2-ptz-visual-servo`) |
+| 1.5 mm Clearance Peg-in-Hole (`carm-open-vocab-servo`) | Field Ultrasonic Flowmeter Open-Loop vs Visual Servo (`b2-ptz-visual-servo`) |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/0X30EF9/carm-open-vocab-servo/main/assets/videos/insert_1_5mm_hole.gif" alt="1.5mm clearance peg-in-hole real-hardware insertion demo" width="300" /> | <img src="https://raw.githubusercontent.com/0X30EF9/b2-ptz-visual-servo/main/captures/carm_a3_ibvs/comparison_carm_a3_ibvs.jpg" alt="Open-loop vs closed-loop angle_ibvs on CVTE CARM A3" width="440" /> |
+| <img src="https://raw.githubusercontent.com/0X30EF9/carm-open-vocab-servo/main/assets/videos/insert_1_5mm_hole.gif" alt="1.5mm clearance peg-in-hole real-hardware insertion demo" width="280" /> | <img src="https://raw.githubusercontent.com/0X30EF9/b2-ptz-visual-servo/main/captures/field_20261214/field_flowmeter_before_after.jpg" alt="Real-field ultrasonic flowmeter open-loop vs visual servo comparison" width="480" /> |
 
 ---
 
